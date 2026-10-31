@@ -2,7 +2,7 @@
   "_meta": {
     "title": "SD Open Play \u2014 Recreation Center Schedules",
     "month": "October 2026",
-    "last_updated": "2026-10-24",
+    "last_updated": "2026-10-31",
     "notes": "Schedules sourced from sandiego.gov PDFs. Update last_updated when refreshing data.",
     "how_to_add_center": "Add an entry to 'centers', then add its events to the matching center_id in 'weekly_events'. Use dow 0=Sun through 6=Sat. Times use 24h integers: sh/sm = start hour/minute, eh/em = end hour/minute."
   },
@@ -776,6 +776,19 @@
   ],
   "date_overrides": [
     {
+      "date": "2026-10-01",
+      "center": "nobel",
+      "blocked": true,
+      "all_day": true,
+      "label": "Nobel Rec Center Closed",
+      "sh": 9,
+      "sm": 0,
+      "eh": 21,
+      "em": 0,
+      "sport": "Other",
+      "_source": "pdf_closure"
+    },
+    {
       "date": "2026-10-04",
       "center": "nobel",
       "blocked": true,
@@ -789,7 +802,33 @@
       "_source": "pdf_closure"
     },
     {
+      "date": "2026-10-08",
+      "center": "nobel",
+      "blocked": true,
+      "all_day": true,
+      "label": "Nobel Rec Center Closed",
+      "sh": 9,
+      "sm": 0,
+      "eh": 21,
+      "em": 0,
+      "sport": "Other",
+      "_source": "pdf_closure"
+    },
+    {
       "date": "2026-10-11",
+      "center": "nobel",
+      "blocked": true,
+      "all_day": true,
+      "label": "Nobel Rec Center Closed",
+      "sh": 9,
+      "sm": 0,
+      "eh": 21,
+      "em": 0,
+      "sport": "Other",
+      "_source": "pdf_closure"
+    },
+    {
+      "date": "2026-10-15",
       "center": "nobel",
       "blocked": true,
       "all_day": true,
@@ -828,7 +867,46 @@
       "_source": "pdf_closure"
     },
     {
+      "date": "2026-10-22",
+      "center": "nobel",
+      "blocked": true,
+      "all_day": true,
+      "label": "Nobel Rec Center Closed",
+      "sh": 9,
+      "sm": 0,
+      "eh": 21,
+      "em": 0,
+      "sport": "Other",
+      "_source": "pdf_closure"
+    },
+    {
       "date": "2026-10-25",
+      "center": "nobel",
+      "blocked": true,
+      "all_day": true,
+      "label": "Nobel Rec Center Closed",
+      "sh": 9,
+      "sm": 0,
+      "eh": 21,
+      "em": 0,
+      "sport": "Other",
+      "_source": "pdf_closure"
+    },
+    {
+      "date": "2026-10-26",
+      "center": "nobel",
+      "blocked": true,
+      "all_day": true,
+      "label": "Nobel Rec Center Closed",
+      "sh": 9,
+      "sm": 0,
+      "eh": 21,
+      "em": 0,
+      "sport": "Other",
+      "_source": "pdf_closure"
+    },
+    {
+      "date": "2026-10-29",
       "center": "nobel",
       "blocked": true,
       "all_day": true,
